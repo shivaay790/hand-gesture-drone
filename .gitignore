@@ -1,0 +1,32 @@
+# Secrets: never commit
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+client_secret*.json
+service_account*.json
+
+# Rebuildable
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+dist/
+.next/
+
+# Large or personal
+*.pth
+*.pt
+*.h5
+*.keras
+*.onnx
+*.task
+*.wav
+*.mp4
+*.db
+breathing_history.json
